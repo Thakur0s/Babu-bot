@@ -16,13 +16,13 @@
     "EMAIL": "",
     "PASSWORD": "",
     "OTPKEY": "",
-    "BOTNAME": "Basanti bot",
+    "BOTNAME": "BABU BOT",
     "PREFIX": ".",
     "ADMINBOT": [
-        "61584192425044"
+        "61580905033523"
     ],
     "NDH": [
-        "61584192425044"
+        "61580905033523"
     ],
     "DATABASE": {
         "sqlite": {
